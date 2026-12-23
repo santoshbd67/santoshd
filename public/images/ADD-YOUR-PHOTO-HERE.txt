@@ -1,0 +1,1 @@
+Add your professional profile photo in this folder and name it profile.jpg. The portfolio will display it automatically.
