@@ -754,7 +754,7 @@ function App() {
   const [termHistory, setTermHistory] = useState([
     {
       type: "sys",
-      text: "ViceNet OS v6.0 (aws-ap-south-1) — Type 'help' or 'summary' for HR brief.",
+      text: "ViceNet OS v6.0 (aws-) — Type 'help' or 'summary' for HR brief.",
     },
     { type: "cmd", text: "whoami" },
     { type: "out", text: TERMINAL_COMMANDS.whoami },
@@ -1051,18 +1051,17 @@ function App() {
             <div className="hero-badges">
               <div className="eyebrow">
                 <span className="status-dot" />
-                <span>VICE CLOUD · OPEN FOR PLATFORM / DEVOPS ROLES</span>
+                <span>OPEN FOR PLATFORM / DEVOPS / CLOUD ROLES</span>
               </div>
               {istTime && (
                 <div className="clock-badge">
-                  <Clock size={12} /> VICE {istTime} IST
+                  <Clock size={12} /> TIME {istTime} IST
                 </div>
               )}
               <div
                 className="wanted-stars"
-                title="5-Star Cloud Reliability Rating"
+                title="4-Star Cloud Reliability Rating"
               >
-                <span className="w-star">★</span>
                 <span className="w-star">★</span>
                 <span className="w-star">★</span>
                 <span className="w-star">★</span>
@@ -1145,9 +1144,6 @@ function App() {
                   </div>
                   <b>CLOUD ARCHITECT</b>
                   <small>Add public/images/profile.jpg</small>
-                </div>
-                <div className="photo-badge">
-                  <span className="pulse-mini" /> MIAMI-VICE · ap-south-1
                 </div>
               </div>
               <div className="hud-chip chip-1">
@@ -1570,7 +1566,7 @@ function App() {
           viewport={{ once: true, amount: 0.15 }}
           variants={fadeUp}
         >
-          <span className="section-index">06 / VICE-NET TERMINAL</span>
+          <span className="section-index">06 / TIME-NET TERMINAL</span>
           <h2>
             Query My Profile <span>via Terminal</span>
           </h2>
